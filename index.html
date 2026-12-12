@@ -542,6 +542,7 @@ function render() {
   window.scrollTo(0, 0);
 }
 render();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 </body>
 </html>
