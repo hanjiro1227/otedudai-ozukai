@@ -302,8 +302,7 @@ function renderHome() {
   let html = '<h1>お手伝いお小遣い</h1><p class="sub">だれが記録する？</p>';
   CHILDREN.forEach(c => {
     html += '<button class="big-btn ' + c.cls + '" onclick="openChild(\'' + c.id + '\')">' +
-      c.name + '<span style="display:block;font-size:16px;font-weight:normal">今月 ' +
-      yen(unsettledTotal(c.id)) + '</span></button>';
+      c.name + '</button>';
   });
   html += '<button class="big-btn parent-btn" onclick="openParent()">おうちの人</button>';
   return html;
