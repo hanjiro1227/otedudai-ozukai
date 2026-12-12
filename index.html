@@ -6,7 +6,7 @@
 <title>お手伝いお小遣い</title>
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="manifest.json?v=3">
 <meta name="theme-color" content="#f2c14e">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -542,7 +542,7 @@ function render() {
   window.scrollTo(0, 0);
 }
 render();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register("sw.js?v=3");
 </script>
 </body>
 </html>
